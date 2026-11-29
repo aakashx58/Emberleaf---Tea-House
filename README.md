@@ -6,6 +6,8 @@ An editorial scroll-driven story page for the Emberleaf tea house. Built as a Ne
   <b>TASTE AUTUMN</b> — a scrolling narrative of tea blends, harvests, and ingredient art.
 </p>
 
+<img width="1919" height="895" alt="image" src="https://github.com/user-attachments/assets/44d9cbf3-2082-4469-8cbc-936cb30544de" />
+
 ## 📖 About
 
 Emberleaf is a single-page editorial story that reveals itself as the user scrolls. Each scroll state transitions ingredients, tins, lids, labels, and background fields with lerped animations driven by Lenis smooth-scroll. Canvas keying is applied to sprite sheets (dunes, flowers, ingredients, tins, funnel) so assets tint cleanly against the editorial color palette.
